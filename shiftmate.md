@@ -1,12 +1,19 @@
-<a href="./README.md">← 프로젝트 목록</a>
-<p><img src="./shiftmate.svg" width="100%" alt="ShiftMate"></p>
+<p><a href="./README.md">← 문승현 프로필</a>　 /　 <a href="./portfolio.pdf">포트폴리오 PDF</a></p>
 <h1>ShiftMate · 매장 근무 관리</h1>
-<p><b>4인 팀 프로젝트 · 개발 중</b>　Spring Boot · Flutter</p>
-<p>점주는 웹에서 근무표와 출퇴근 기록을 관리하고 직원은 앱에서 출퇴근을 기록합니다. 제가 맡은 부분은 근태 관리와 근무자 간 업무 인수인계입니다.</p>
-<h2>자정을 넘겨 일하면 근무시간은 어떻게 계산할까?</h2>
-<p>밤 10시에 출근하고 다음 날 새벽 2시에 퇴근한 경우, 시각만 빼면 음수가 됩니다. 날짜를 포함한 출퇴근 시점으로 전체 시간을 구하고 휴게시간을 차감하는 방식으로 설계하고 있습니다.</p>
-<table><tr><th>설계 예시</th><th>기준</th></tr><tr><td>출근과 퇴근</td><td>월요일 22시부터 화요일 02시까지</td></tr><tr><td>전체 근무</td><td>4시간</td></tr><tr><td>휴게시간</td><td>30분</td></tr><tr><td>예상 실근무</td><td><b>3시간 30분</b></td></tr></table>
-<h2>담당 기능과 확인할 항목</h2>
-<ul><li><b>출퇴근</b>　매장 위치와 QR 유효시간을 확인하고 중복 기록을 막습니다.</li><li><b>근태 정정</b>　정정 요청을 승인한 뒤 근무시간이 바뀌는지 확인합니다.</li><li><b>업무 인계</b>　교대 시 남은 체크리스트와 메모를 다음 근무자에게 전달합니다.</li></ul>
+<p align="center"><b>팀 프로젝트  ·  4차</b>　 /　 4인 팀 · 개발 중</p>
+<p align="center"><a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="32"></a> <a href="./stack.md#flutter"><img src="./tech-flutter.svg" alt="Flutter" height="32"></a> <a href="./stack.md#dart"><img src="./tech-dart.svg" alt="Dart" height="32"></a></p>
+<p align="center"><a href="./demo.md#shiftmate"><img src="./go-demo.svg" alt="시연 보기" height="35"></a> <a href="./portfolio.pdf"><img src="./go-pdf.svg" alt="포트폴리오 PDF" height="35"></a> <a href="./notes.md#shiftmate"><img src="./go-notes.svg" alt="개발 노트" height="35"></a></p>
+<a href="./demo.md#shiftmate"><img src="./shiftmate.svg" alt="매장 근무 관리 시안" width="100%"></a>
+<p align="center"><sub>가상 화면 · 이미지를 누르면 시연 페이지로 이동합니다.</sub></p>
+<h2>프로젝트 소개</h2>
+<p>매장 직원의 출퇴근과 교대 업무를 연결합니다.</p>
+<p><b>담당</b>　근태 관리 · 체크리스트 · 인수인계</p>
+<h2>기능 흐름</h2>
+<ol><li>QR로 출근</li><li>마감 업무 인계</li><li>퇴근과 휴게시간 반영</li></ol>
+<h2>자정을 넘긴 근무는 몇 시간일까?</h2>
+<p>월요일 22시에 출근해 화요일 02시에 퇴근했습니다. 날짜를 포함한 두 시각의 차이에서 휴게시간을 뺍니다.</p>
+<p>근무 시작일과 종료일을 함께 저장하면 야간 근무도 같은 계산식을 쓸 수 있습니다.</p>
+<p>퇴근 기록이 없으면 근무를 확정하지 않고 정정 요청으로 이어집니다.</p>
+<a href="./notes.md#shiftmate">판단 기준과 테스트 예시 보기 →</a>
 <hr>
-<p><a href="./README.md">전체 프로젝트</a>　·　<a href="./rental.md">동네 빌림 →</a></p>
+<p align="center"><a href="./README.md">전체 프로젝트</a>　　 <a href="./rental.md">동네 빌림 →</a></p>
