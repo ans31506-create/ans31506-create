@@ -5,11 +5,11 @@
 <p align="center"><a href="./portfolio.pdf"><img src="./go-pdf.svg" alt="포트폴리오 PDF" height="32"></a> &nbsp;<a href="#projects"><img src="./go-projects.svg" alt="프로젝트" height="32"></a> &nbsp;<a href="./demo.md"><img src="./go-test.svg" alt="배포 데모" height="32"></a> &nbsp;<a href="./notes.md"><img src="./go-notes.svg" alt="개발 노트" height="32"></a></p>
 <h2 align="center">Tech Stack</h2>
 <table align="center">
-<tr><td align="center" width="132"><b>Backend</b></td><td width="426"><a href="./stack.md#java"><img src="./tech-java.svg" alt="Java" height="28"></a> <a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="28"></a> <a href="./stack.md#python"><img src="./tech-python.svg" alt="Python" height="28"></a> <a href="./stack.md#django"><img src="./tech-django.svg" alt="Django" height="28"></a></td></tr>
-<tr><td align="center" width="132"><b>Frontend</b></td><td width="426"><a href="./stack.md#javascript"><img src="./tech-javascript.svg" alt="JavaScript" height="28"></a> <a href="./stack.md#react"><img src="./tech-react.svg" alt="React" height="28"></a> <a href="./stack.md#thymeleaf"><img src="./tech-thymeleaf.svg" alt="Thymeleaf" height="28"></a></td></tr>
-<tr><td align="center" width="132"><b>Mobile</b></td><td width="426"><a href="./stack.md#flutter"><img src="./tech-flutter.svg" alt="Flutter" height="28"></a> <a href="./stack.md#dart"><img src="./tech-dart.svg" alt="Dart" height="28"></a></td></tr>
-<tr><td align="center" width="132"><b>Data &amp; Tools</b></td><td width="426"><a href="./stack.md#mysql"><img src="./tech-mysql.svg" alt="MySQL" height="28"></a> <a href="./stack.md#hibernate"><img src="./tech-hibernate.svg" alt="Hibernate" height="28"></a> <a href="./stack.md#git"><img src="./tech-git.svg" alt="Git" height="28"></a> <a href="./stack.md#github"><img src="./tech-github.svg" alt="GitHub" height="28"></a></td></tr>
-<tr><td align="center" width="132"><b>Vision</b></td><td width="426"><a href="./stack.md#cplusplus"><img src="./tech-cplusplus.svg" alt="C++" height="28"></a> <a href="./stack.md#opencv"><img src="./tech-opencv.svg" alt="OpenCV" height="28"></a></td></tr>
+<tr><td align="center" width="132"><b>Backend</b></td><td width="426"><a href="./stack.md#java"><img src="./tech-java.svg" alt="Java" height="25"></a> <a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="25"></a> <a href="./stack.md#python"><img src="./tech-python.svg" alt="Python" height="25"></a> <a href="./stack.md#django"><img src="./tech-django.svg" alt="Django" height="25"></a></td></tr>
+<tr><td align="center" width="132"><b>Frontend</b></td><td width="426"><a href="./stack.md#javascript"><img src="./tech-javascript.svg" alt="JavaScript" height="25"></a> <a href="./stack.md#react"><img src="./tech-react.svg" alt="React" height="25"></a> <a href="./stack.md#thymeleaf"><img src="./tech-thymeleaf.svg" alt="Thymeleaf" height="25"></a></td></tr>
+<tr><td align="center" width="132"><b>Mobile</b></td><td width="426"><a href="./stack.md#flutter"><img src="./tech-flutter.svg" alt="Flutter" height="25"></a> <a href="./stack.md#dart"><img src="./tech-dart.svg" alt="Dart" height="25"></a></td></tr>
+<tr><td align="center" width="132"><b>Data &amp; Tools</b></td><td width="426"><a href="./stack.md#mysql"><img src="./tech-mysql.svg" alt="MySQL" height="25"></a> <a href="./stack.md#hibernate"><img src="./tech-hibernate.svg" alt="Hibernate" height="25"></a> <a href="./stack.md#git"><img src="./tech-git.svg" alt="Git" height="25"></a> <a href="./stack.md#github"><img src="./tech-github.svg" alt="GitHub" height="25"></a></td></tr>
+<tr><td align="center" width="132"><b>Vision</b></td><td width="426"><a href="./stack.md#cplusplus"><img src="./tech-cplusplus.svg" alt="C++" height="25"></a> <a href="./stack.md#opencv"><img src="./tech-opencv.svg" alt="OpenCV" height="25"></a></td></tr>
 </table>
 <p align="center"><sub><a href="./stack.md">기술별 적용 사례 보기 →</a></sub></p>
 <h2 align="center">Projects</h2>
@@ -21,14 +21,14 @@
 <p align="center"><a href="./demo.md#shiftmate"><img src="./shiftmate.svg" alt="매장 근무 관리 예시 화면" width="96%"></a></p>
 <p align="center"><b>매장 근무 관리</b><br><sub>GPS·QR 출퇴근 및 정정 승인<br>교대 업무 체크리스트와 인수인계</sub></p>
 <p align="center"><a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="23"></a> <a href="./stack.md#flutter"><img src="./tech-flutter.svg" alt="Flutter" height="23"></a> <a href="./stack.md#dart"><img src="./tech-dart.svg" alt="Dart" height="23"></a></p>
-<p align="center"><a href="./demo.md#shiftmate"><img src="./go-test.svg" alt="배포 데모" height="29"></a> <a href="./shiftmate.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="29"></a> <a href="./notes.md#shiftmate"><img src="./go-notes.svg" alt="개발 노트" height="29"></a></p>
+<p align="center"><a href="./demo.md#shiftmate"><img src="./go-test.svg" alt="배포 데모" height="26"></a> <a href="./shiftmate.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="26"></a> <a href="./notes.md#shiftmate"><img src="./go-notes.svg" alt="개발 노트" height="26"></a></p>
 </td>
 <td align="center" valign="top" width="50%">
 <p align="center"><b><a href="./rental.md">동네 빌림</a></b><br><sub>2차 팀 프로젝트 · 웹</sub></p>
 <p align="center"><a href="./demo.md#rental"><img src="./rental.svg" alt="이웃 간 물품 대여 예시 화면" width="96%"></a></p>
 <p align="center"><b>이웃 간 물품 대여</b><br><sub>대여 건별 후기 작성 · 기간별 평점 조회<br>토스페이먼츠 테스트 결제 승인</sub></p>
 <p align="center"><a href="./stack.md#java"><img src="./tech-java.svg" alt="Java" height="23"></a> <a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="23"></a> <a href="./stack.md#thymeleaf"><img src="./tech-thymeleaf.svg" alt="Thymeleaf" height="23"></a></p>
-<p align="center"><a href="./demo.md#rental"><img src="./go-test.svg" alt="배포 데모" height="29"></a> <a href="./rental.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="29"></a> <a href="./notes.md#rental"><img src="./go-notes.svg" alt="개발 노트" height="29"></a></p>
+<p align="center"><a href="./demo.md#rental"><img src="./go-test.svg" alt="배포 데모" height="26"></a> <a href="./rental.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="26"></a> <a href="./notes.md#rental"><img src="./go-notes.svg" alt="개발 노트" height="26"></a></p>
 </td>
 </tr>
 <tr>
@@ -37,14 +37,14 @@
 <p align="center"><a href="./demo.md#service"><img src="./service.svg" alt="수리 이력 관리 예시 화면" width="96%"></a></p>
 <p align="center"><b>수리 이력 관리</b><br><sub>접수 등록 및 첨부 이미지 관리<br>처리 상태 변경과 현황 집계</sub></p>
 <p align="center"><a href="./stack.md#python"><img src="./tech-python.svg" alt="Python" height="23"></a> <a href="./stack.md#django"><img src="./tech-django.svg" alt="Django" height="23"></a> <a href="./stack.md#mysql"><img src="./tech-mysql.svg" alt="MySQL" height="23"></a></p>
-<p align="center"><a href="./demo.md#service"><img src="./go-test.svg" alt="배포 데모" height="29"></a> <a href="./service.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="29"></a> <a href="./notes.md#service"><img src="./go-notes.svg" alt="개발 노트" height="29"></a></p>
+<p align="center"><a href="./demo.md#service"><img src="./go-test.svg" alt="배포 데모" height="26"></a> <a href="./service.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="26"></a> <a href="./notes.md#service"><img src="./go-notes.svg" alt="개발 노트" height="26"></a></p>
 </td>
 <td align="center" valign="top" width="50%">
 <p align="center"><b><a href="./vision.md">매장 방문자 집계</a></b><br><sub>졸업작품 · 컴퓨터 비전</sub></p>
 <p align="center"><a href="./demo.md#vision"><img src="./vision.svg" alt="영상 속 객체 탐지 예시 화면" width="96%"></a></p>
 <p align="center"><b>실시간 웹카메라 영상 기반 집계</b><br><sub>YOLOv4 사람 탐지 및 IoU 기반 추적<br>방문자 수와 체류시간 집계</sub></p>
 <p align="center"><a href="./stack.md#python"><img src="./tech-python.svg" alt="Python" height="23"></a> <a href="./stack.md#opencv"><img src="./tech-opencv.svg" alt="OpenCV" height="23"></a></p>
-<p align="center"><a href="./demo.md#vision"><img src="./go-test.svg" alt="배포 데모" height="29"></a> <a href="./vision.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="29"></a> <a href="./notes.md#vision"><img src="./go-notes.svg" alt="개발 노트" height="29"></a></p>
+<p align="center"><a href="./demo.md#vision"><img src="./go-test.svg" alt="배포 데모" height="26"></a> <a href="./vision.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="26"></a> <a href="./notes.md#vision"><img src="./go-notes.svg" alt="개발 노트" height="26"></a></p>
 </td>
 </tr>
 </table>
