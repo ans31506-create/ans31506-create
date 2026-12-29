@@ -25,6 +25,11 @@
 <p><img src="./tech-javascript.svg" alt="JavaScript" height="28"></p>
 <p>조회 기간을 바꾸면 선택한 기간의 평점과 건수를 함께 갱신합니다.</p>
 <p><a href="./rental.md">동네 빌림 · 포트폴리오 →</a>　<a href="./demo.md#rental">시연 화면 →</a></p>
+<a name="react"></a>
+<h2>React</h2>
+<p><img src="./tech-react.svg" alt="React" height="28"></p>
+<p>컴포넌트 기반의 웹 화면 구성과 상태 관리를 학습하고 있습니다.</p>
+<p><a href="https://react.dev/">React 공식 문서 →</a></p>
 <a name="thymeleaf"></a>
 <h2>Thymeleaf</h2>
 <p><img src="./tech-thymeleaf.svg" alt="Thymeleaf" height="28"></p>

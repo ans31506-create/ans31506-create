@@ -1,87 +1,69 @@
-# 문승현 | Seunghyeon Moon
+<h1 align="center">문승현 · Seunghyeon Moon</h1>
+<p align="center"><b>Java · Spring Boot 중심의 웹 개발자</b></p>
+<p align="center">기능을 개발할 때 사용자 요청이 서버와 데이터베이스를 거쳐<br>화면에 반영되는 과정까지 확인합니다.<br>예외 상황의 원인을 파악하고 문제를 해결하는 과정을 중요하게 생각합니다.</p>
 
-**Java · Spring Boot 기반 웹 개발자**
-
-서비스의 기능을 구현할 때 데이터의 흐름과 예외 상황까지 함께 고려합니다.<br>
-기능이 동작하는 것에서 그치지 않고, 문제가 발생한 원인을 파악하고 해결하는 과정을 중요하게 생각합니다.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-334155?style=flat-square&logo=adobeacrobatreader&logoColor=white)](./portfolio.pdf) [![Projects](https://img.shields.io/badge/Projects-334155?style=flat-square&logo=github&logoColor=white)](#projects) [![Demo](https://img.shields.io/badge/Demo-334155?style=flat-square)](./demo.md) [![Dev Notes](https://img.shields.io/badge/Dev%20Notes-334155?style=flat-square&logo=readthedocs&logoColor=white)](./notes.md)
-
----
-
-## 🛠 Tech Stack
-
-| 분야 | 기술 |
-| :--- | :--- |
-| **Backend** | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./stack.md#java) [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)](./stack.md#spring) [![JPA / Hibernate](https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)](./stack.md#hibernate) [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](./stack.md#python) [![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)](./stack.md#django) |
-| **Frontend** | [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](./stack.md#javascript) [![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/) [![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)](./stack.md#thymeleaf) |
-| **Mobile** | [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](./stack.md#flutter) [![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](./stack.md#dart) |
-| **Database** | [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](./stack.md#mysql) |
-| **Tools** | [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](./stack.md#git) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](./stack.md#github) |
-| **Computer Vision** | [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](./stack.md#cplusplus) [![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](./stack.md#opencv) |
-
-[기술별 적용 사례 보기 →](./stack.md)
-
----
-
-## 📌 Projects
-
-<sub>프로젝트별 대표 화면은 현재 디자인 검토용 시안입니다.</sub>
-
-<table>
+<p align="center"><a href="./portfolio.pdf"><img src="./go-pdf.svg" alt="포트폴리오 PDF" height="32"></a> &nbsp;<a href="#projects"><img src="./go-projects.svg" alt="프로젝트" height="32"></a> &nbsp;<a href="./demo.md"><img src="./go-test.svg" alt="배포 데모" height="32"></a> &nbsp;<a href="./notes.md"><img src="./go-notes.svg" alt="개발 노트" height="32"></a></p>
+<h2 align="center">Tech Stack</h2>
+<table align="center">
+<tr><td align="center" width="132"><b>Backend</b></td><td width="426"><a href="./stack.md#java"><img src="./tech-java.svg" alt="Java" height="28"></a> <a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="28"></a> <a href="./stack.md#python"><img src="./tech-python.svg" alt="Python" height="28"></a> <a href="./stack.md#django"><img src="./tech-django.svg" alt="Django" height="28"></a></td></tr>
+<tr><td align="center" width="132"><b>Frontend</b></td><td width="426"><a href="./stack.md#javascript"><img src="./tech-javascript.svg" alt="JavaScript" height="28"></a> <a href="./stack.md#react"><img src="./tech-react.svg" alt="React" height="28"></a> <a href="./stack.md#thymeleaf"><img src="./tech-thymeleaf.svg" alt="Thymeleaf" height="28"></a></td></tr>
+<tr><td align="center" width="132"><b>Mobile</b></td><td width="426"><a href="./stack.md#flutter"><img src="./tech-flutter.svg" alt="Flutter" height="28"></a> <a href="./stack.md#dart"><img src="./tech-dart.svg" alt="Dart" height="28"></a></td></tr>
+<tr><td align="center" width="132"><b>Data &amp; Tools</b></td><td width="426"><a href="./stack.md#mysql"><img src="./tech-mysql.svg" alt="MySQL" height="28"></a> <a href="./stack.md#hibernate"><img src="./tech-hibernate.svg" alt="Hibernate" height="28"></a> <a href="./stack.md#git"><img src="./tech-git.svg" alt="Git" height="28"></a> <a href="./stack.md#github"><img src="./tech-github.svg" alt="GitHub" height="28"></a></td></tr>
+<tr><td align="center" width="132"><b>Vision</b></td><td width="426"><a href="./stack.md#cplusplus"><img src="./tech-cplusplus.svg" alt="C++" height="28"></a> <a href="./stack.md#opencv"><img src="./tech-opencv.svg" alt="OpenCV" height="28"></a></td></tr>
+</table>
+<p align="center"><sub><a href="./stack.md">기술별 적용 사례 보기 →</a></sub></p>
+<h2 align="center">Projects</h2>
+<p align="center"><sub>아래 화면과 데모는 가상 데이터로 만든 시안입니다.</sub></p>
+<table align="center">
 <tr>
-<td width="50%" valign="top">
-<h3><a href="./shiftmate.md">01. ShiftMate</a></h3>
-<b>매장 근무 및 업무 관리 서비스</b><br><sub>4차 팀 프로젝트 · 웹 / 앱 · 개발 진행 중</sub><br><br>
-<a href="./shiftmate.md"><img src="./shiftmate.svg" width="100%" alt="ShiftMate 디자인 시안"></a>
-<p><b>주요 기능</b></p><ul><li>GPS·QR 출퇴근 및 근태 기록</li><li>출퇴근 기록 정정 및 승인</li><li>업무 체크리스트와 교대 인수인계</li></ul>
-<p><sub>Spring Boot · Flutter · Dart</sub></p>
-<p><a href="./shiftmate.md"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square" alt="포트폴리오"></a> <a href="./demo.md#shiftmate"><img src="https://img.shields.io/badge/Demo-64748B?style=flat-square" alt="시안 데모"></a> <a href="./notes.md#shiftmate"><img src="https://img.shields.io/badge/Dev%20Notes-334155?style=flat-square" alt="개발 노트"></a></p>
+<td align="center" valign="top" width="50%">
+<p align="center"><b><a href="./shiftmate.md">ShiftMate</a></b><br><sub>4차 팀 프로젝트 · 웹 · 앱 · 진행 중</sub></p>
+<p align="center"><a href="./demo.md#shiftmate"><img src="./shiftmate.svg" alt="매장 근무 관리 예시 화면" width="96%"></a></p>
+<p align="center"><b>매장 근무 관리</b><br><sub>GPS·QR 출퇴근 및 정정 승인<br>교대 업무 체크리스트와 인수인계</sub></p>
+<p align="center"><a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="23"></a> <a href="./stack.md#flutter"><img src="./tech-flutter.svg" alt="Flutter" height="23"></a> <a href="./stack.md#dart"><img src="./tech-dart.svg" alt="Dart" height="23"></a></p>
+<p align="center"><a href="./demo.md#shiftmate"><img src="./go-test.svg" alt="배포 데모" height="29"></a> <a href="./shiftmate.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="29"></a> <a href="./notes.md#shiftmate"><img src="./go-notes.svg" alt="개발 노트" height="29"></a></p>
 </td>
-<td width="50%" valign="top">
-<h3><a href="./rental.md">02. 동네 빌림</a></h3>
-<b>지역 기반 물품 대여 플랫폼</b><br><sub>2차 팀 프로젝트 · 웹</sub><br><br>
-<a href="./rental.md"><img src="./rental.svg" width="100%" alt="동네 빌림 디자인 시안"></a>
-<p><b>주요 기능</b></p><ul><li>대여 건별 후기 작성 및 중복 방지</li><li>기간별 후기·평점 조회</li><li>토스페이먼츠 테스트 결제 승인 연동</li></ul>
-<p><sub>Java · Spring Boot · JPA · Thymeleaf</sub></p>
-<p><a href="./rental.md"><img src="https://img.shields.io/badge/Portfolio-16A34A?style=flat-square" alt="포트폴리오"></a> <a href="./demo.md#rental"><img src="https://img.shields.io/badge/Demo-64748B?style=flat-square" alt="시안 데모"></a> <a href="./notes.md#rental"><img src="https://img.shields.io/badge/Dev%20Notes-334155?style=flat-square" alt="개발 노트"></a></p>
+<td align="center" valign="top" width="50%">
+<p align="center"><b><a href="./rental.md">동네 빌림</a></b><br><sub>2차 팀 프로젝트 · 웹</sub></p>
+<p align="center"><a href="./demo.md#rental"><img src="./rental.svg" alt="이웃 간 물품 대여 예시 화면" width="96%"></a></p>
+<p align="center"><b>이웃 간 물품 대여</b><br><sub>대여 건별 후기 작성 · 기간별 평점 조회<br>토스페이먼츠 테스트 결제 승인</sub></p>
+<p align="center"><a href="./stack.md#java"><img src="./tech-java.svg" alt="Java" height="23"></a> <a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="23"></a> <a href="./stack.md#thymeleaf"><img src="./tech-thymeleaf.svg" alt="Thymeleaf" height="23"></a></p>
+<p align="center"><a href="./demo.md#rental"><img src="./go-test.svg" alt="배포 데모" height="29"></a> <a href="./rental.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="29"></a> <a href="./notes.md#rental"><img src="./go-notes.svg" alt="개발 노트" height="29"></a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="./service.md">03. A/S 접수 관리</a></h3>
-<b>수리 접수 및 처리 현황 관리 시스템</b><br><sub>개인 프로젝트 · 웹</sub><br><br>
-<a href="./service.md"><img src="./service.svg" width="100%" alt="A/S 접수 관리 디자인 시안"></a>
-<p><b>주요 기능</b></p><ul><li>수리 접수 등록 및 이미지 첨부</li><li>처리 상태 변경과 현황 집계</li><li>상태 수정 시 기존 첨부파일 유지</li></ul>
-<p><sub>Python · Django · MySQL</sub></p>
-<p><a href="./service.md"><img src="https://img.shields.io/badge/Portfolio-D97706?style=flat-square" alt="포트폴리오"></a> <a href="./demo.md#service"><img src="https://img.shields.io/badge/Demo-64748B?style=flat-square" alt="시안 데모"></a> <a href="./notes.md#service"><img src="https://img.shields.io/badge/Dev%20Notes-334155?style=flat-square" alt="개발 노트"></a></p>
+<td align="center" valign="top" width="50%">
+<p align="center"><b><a href="./service.md">A/S 접수 관리</a></b><br><sub>개인 프로젝트 · 웹</sub></p>
+<p align="center"><a href="./demo.md#service"><img src="./service.svg" alt="수리 이력 관리 예시 화면" width="96%"></a></p>
+<p align="center"><b>수리 이력 관리</b><br><sub>접수 등록 및 첨부 이미지 관리<br>처리 상태 변경과 현황 집계</sub></p>
+<p align="center"><a href="./stack.md#python"><img src="./tech-python.svg" alt="Python" height="23"></a> <a href="./stack.md#django"><img src="./tech-django.svg" alt="Django" height="23"></a> <a href="./stack.md#mysql"><img src="./tech-mysql.svg" alt="MySQL" height="23"></a></p>
+<p align="center"><a href="./demo.md#service"><img src="./go-test.svg" alt="배포 데모" height="29"></a> <a href="./service.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="29"></a> <a href="./notes.md#service"><img src="./go-notes.svg" alt="개발 노트" height="29"></a></p>
 </td>
-<td width="50%" valign="top">
-<h3><a href="./vision.md">04. 매장 방문자 집계</a></h3>
-<b>실시간 웹카메라 영상 기반 방문자 집계</b><br><sub>대학교 졸업작품 · 컴퓨터 비전</sub><br><br>
-<a href="./vision.md"><img src="./vision.svg" width="100%" alt="매장 방문자 집계 디자인 시안"></a>
-<p><b>주요 기능</b></p><ul><li>YOLOv4 영상 내 사람 탐지</li><li>IoU 기반 탐지 객체 추적</li><li>방문자 수·체류시간 집계 및 출력</li></ul>
-<p><sub>Python · OpenCV · YOLOv4</sub></p>
-<p><a href="./vision.md"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square" alt="포트폴리오"></a> <a href="./demo.md#vision"><img src="https://img.shields.io/badge/Demo-64748B?style=flat-square" alt="시안 데모"></a> <a href="./notes.md#vision"><img src="https://img.shields.io/badge/Dev%20Notes-334155?style=flat-square" alt="개발 노트"></a></p>
+<td align="center" valign="top" width="50%">
+<p align="center"><b><a href="./vision.md">매장 방문자 집계</a></b><br><sub>졸업작품 · 컴퓨터 비전</sub></p>
+<p align="center"><a href="./demo.md#vision"><img src="./vision.svg" alt="영상 속 객체 탐지 예시 화면" width="96%"></a></p>
+<p align="center"><b>실시간 웹카메라 영상 기반 집계</b><br><sub>YOLOv4 사람 탐지 및 IoU 기반 추적<br>방문자 수와 체류시간 집계</sub></p>
+<p align="center"><a href="./stack.md#python"><img src="./tech-python.svg" alt="Python" height="23"></a> <a href="./stack.md#opencv"><img src="./tech-opencv.svg" alt="OpenCV" height="23"></a></p>
+<p align="center"><a href="./demo.md#vision"><img src="./go-test.svg" alt="배포 데모" height="29"></a> <a href="./vision.md"><img src="./go-portfolio.svg" alt="포트폴리오" height="29"></a> <a href="./notes.md#vision"><img src="./go-notes.svg" alt="개발 노트" height="29"></a></p>
 </td>
 </tr>
 </table>
-
----
-
-## 🔍 Troubleshooting
-
-<details><summary><b>동네 빌림</b> · 조회 기간 변경 시 비동기 응답 순서 역전</summary>
-<p>최근 30일 요청이 늦게 끝나도 이후 선택한 최근 6개월 조회 결과를 덮어쓰지 않도록 마지막 요청의 결과만 화면에 반영했습니다.</p>
-<p><a href="./notes.md#rental">개발 노트 보기 →</a></p>
-</details>
-<details><summary><b>A/S 접수 관리</b> · 처리 상태 변경 시 기존 첨부 이미지 유지</summary>
-<p>새 파일이 있을 때만 기존 첨부파일 경로를 교체하도록 처리했습니다.</p>
-<p><a href="./notes.md#service">개발 노트 보기 →</a></p>
-</details>
-<details><summary><b>ShiftMate</b> · 자정을 넘긴 근무시간 계산 (설계 사례)</summary>
-<p>날짜를 포함한 출퇴근 시각의 차이에서 휴게시간을 제외하는 방식으로 설계했습니다.</p>
+<h2 align="center">문제 해결 기록</h2>
+<details><summary><b>ShiftMate</b>　·　자정을 넘긴 근무시간 계산 (설계 사례)</summary>
+<p>월요일 22시 출근과 화요일 02시 퇴근처럼 자정을 넘기는 근무시간을 정확히 산정하도록 날짜를 포함한 시각 차이에서 휴게시간을 빼는 방식으로 설계했습니다.</p>
 <p><a href="./notes.md#shiftmate">개발 노트 보기 →</a></p>
 </details>
-
-[전체 개발 노트 →](./notes.md)
+<details><summary><b>동네 빌림</b>　·　조회 응답이 뒤늦게 도착할 때</summary>
+<p>최근 30일을 누른 직후 최근 6개월을 선택했습니다. 마지막 요청의 결과만 평점과 후기 수에 함께 반영합니다.</p>
+<p><a href="./notes.md#rental">개발 노트 보기 →</a></p>
+</details>
+<details><summary><b>A/S 접수 관리</b>　·　수리 상태를 바꿀 때 사진 유지</summary>
+<p>접수 번호 024의 처리 상태를 완료로 바꿉니다. 새 사진을 첨부한 경우에만 기존 파일 경로를 교체합니다.</p>
+<p><a href="./notes.md#service">개발 노트 보기 →</a></p>
+</details>
+<details><summary><b>졸업작품</b>　·　영상에서 동일한 방문자를 구분하는 방법</summary>
+<p>이전 프레임의 탐지 영역과 현재 탐지 영역을 IoU로 비교해 방문자를 추적하는 방식을 구현했습니다.</p>
+<p><a href="./vision.md">프로젝트 상세 보기 →</a></p>
+</details>
+<hr>
+<p align="center"><sub><a href="./portfolio.pdf">포트폴리오 PDF</a>　 ·　 <a href="./demo.md">배포 데모</a>　 ·　 <a href="./notes.md">개발 노트</a></sub></p>
