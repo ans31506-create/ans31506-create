@@ -1,17 +1,27 @@
 <h1 align="center">문승현 · Seunghyeon Moon</h1>
 <p align="center"><b>Java · Spring Boot 중심의 웹 개발자</b></p>
-<p align="center">기능을 개발할 때 사용자 요청이 서버와 데이터베이스를 거쳐<br>화면에 반영되는 과정까지 확인합니다.<br>예외 상황의 원인을 파악하고 문제를 해결하는 과정을 중요하게 생각합니다.</p>
 
 <p align="center"><a href="./portfolio.pdf"><img src="./go-pdf.svg" alt="포트폴리오 PDF" height="32"></a> &nbsp;<a href="#projects"><img src="./go-projects.svg" alt="프로젝트" height="32"></a> &nbsp;<a href="./demo.md"><img src="./go-test.svg" alt="배포 데모" height="32"></a> &nbsp;<a href="./notes.md"><img src="./go-notes.svg" alt="개발 노트" height="32"></a></p>
-<h2 align="center">Tech Stack</h2>
-<table align="center">
+
+---
+
+## About Me
+
+- **Java · Spring Boot**를 중심으로 사용자 요청부터 데이터베이스 처리, 화면 반영까지 연결합니다.
+- 후기 작성 조건, 결제 승인, 조회 순서와 같은 예외 상황을 고려하며 문제의 원인을 찾습니다.
+- Django 기반 개인 웹 프로젝트와 Python 기반 영상 처리 졸업작품을 개발한 경험이 있습니다.
+
+## Tech Stack
+
+<table>
 <tr><td align="center" width="132"><b>Backend</b></td><td width="426"><a href="./stack.md#java"><img src="./tech-java.svg" alt="Java" height="25"></a> <a href="./stack.md#spring"><img src="./tech-spring.svg" alt="Spring Boot" height="25"></a> <a href="./stack.md#python"><img src="./tech-python.svg" alt="Python" height="25"></a> <a href="./stack.md#django"><img src="./tech-django.svg" alt="Django" height="25"></a></td></tr>
 <tr><td align="center" width="132"><b>Frontend</b></td><td width="426"><a href="./stack.md#javascript"><img src="./tech-javascript.svg" alt="JavaScript" height="25"></a> <a href="./stack.md#react"><img src="./tech-react.svg" alt="React" height="25"></a> <a href="./stack.md#thymeleaf"><img src="./tech-thymeleaf.svg" alt="Thymeleaf" height="25"></a></td></tr>
 <tr><td align="center" width="132"><b>Mobile</b></td><td width="426"><a href="./stack.md#flutter"><img src="./tech-flutter.svg" alt="Flutter" height="25"></a> <a href="./stack.md#dart"><img src="./tech-dart.svg" alt="Dart" height="25"></a></td></tr>
 <tr><td align="center" width="132"><b>Data &amp; Tools</b></td><td width="426"><a href="./stack.md#mysql"><img src="./tech-mysql.svg" alt="MySQL" height="25"></a> <a href="./stack.md#hibernate"><img src="./tech-hibernate.svg" alt="Hibernate" height="25"></a> <a href="./stack.md#git"><img src="./tech-git.svg" alt="Git" height="25"></a> <a href="./stack.md#github"><img src="./tech-github.svg" alt="GitHub" height="25"></a></td></tr>
 <tr><td align="center" width="132"><b>Vision</b></td><td width="426"><a href="./stack.md#cplusplus"><img src="./tech-cplusplus.svg" alt="C++" height="25"></a> <a href="./stack.md#opencv"><img src="./tech-opencv.svg" alt="OpenCV" height="25"></a></td></tr>
 </table>
-<p align="center"><sub><a href="./stack.md">기술별 적용 사례 보기 →</a></sub></p>
+<p><sub><a href="./stack.md">기술별 적용 사례 보기 →</a></sub></p>
+
 <h2 align="center">Projects</h2>
 <p align="center"><sub>아래 화면과 데모는 가상 데이터로 만든 시안입니다.</sub></p>
 <table align="center">
